@@ -1,0 +1,25 @@
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Databases and local data
+*.db
+*.sqlite
+*.sqlite3
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

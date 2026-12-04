@@ -1,0 +1,95 @@
+{
+  "profile": {
+    "name": "Leo",
+    "handle": "leojm7jm9-jpg",
+    "github_url": "https://github.com/leojm7jm9-jpg",
+    "summary": "Builder working on async Python market-simulation systems, interactive 3D web prototypes, and AI-native developer workflows."
+  },
+  "active_projects": [
+    {
+      "name": "Prediction Market Simulation & Trading Framework",
+      "status": "active",
+      "summary": "Modular async Python system for real-time orderbook and oracle ingestion, strict paper-trading simulation with depth and slippage modeling, risk guardrails, settlement reconciliation, and live observability dashboards.",
+      "stack": [
+        "Python 3.11+",
+        "asyncio",
+        "httpx",
+        "websockets",
+        "pydantic",
+        "rich",
+        "SQLite",
+        "pytest",
+        "uv"
+      ]
+    },
+    {
+      "name": "Interactive 3D Web Prototypes",
+      "status": "active",
+      "summary": "Lightweight browser-based 3D creative coding experiments and interactive coastal scenes.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "WebGL"
+      ]
+    },
+    {
+      "name": "AI-Native Context & Agent Workflows",
+      "status": "active",
+      "summary": "Open, low-token structured context interfaces (llms.txt, NOW.md, context.json) and autonomous multi-agent engineering workflows.",
+      "stack": [
+        "Markdown",
+        "JSON",
+        "Python",
+        "GitHub CLI"
+      ]
+    }
+  ],
+  "tech_stack": {
+    "languages": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "HTML5",
+      "CSS3"
+    ],
+    "frameworks_and_libraries": [
+      "asyncio",
+      "httpx",
+      "websockets",
+      "pydantic",
+      "rich",
+      "pytest",
+      "WebGL"
+    ],
+    "tools_and_platforms": [
+      "uv",
+      "SQLite",
+      "Git",
+      "GitHub CLI"
+    ]
+  },
+  "ai_preferences": {
+    "user_reply_language": "Traditional Chinese",
+    "code_and_docs_language": "English",
+    "keep_technical_terms_in_english": true,
+    "style": [
+      "concise",
+      "high-signal",
+      "autonomous-execution",
+      "verification-first"
+    ],
+    "privacy_rules": [
+      "Never include PII, private emails, tokens, wallet addresses, private IPs, or absolute local paths in public artifacts.",
+      "Summarize proprietary trading logic at a high level without exposing strategy parameters or raw source code."
+    ]
+  },
+  "links": {
+    "profile": "https://github.com/leojm7jm9-jpg",
+    "repository": "https://github.com/leojm7jm9-jpg/leojm7jm9-jpg",
+    "raw_llms_txt": "https://raw.githubusercontent.com/leojm7jm9-jpg/leojm7jm9-jpg/main/llms.txt",
+    "raw_now_md": "https://raw.githubusercontent.com/leojm7jm9-jpg/leojm7jm9-jpg/main/NOW.md",
+    "raw_context_json": "https://raw.githubusercontent.com/leojm7jm9-jpg/leojm7jm9-jpg/main/context.json"
+  },
+  "last_updated": "2026-12-05"
+}

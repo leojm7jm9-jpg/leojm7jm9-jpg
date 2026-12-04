@@ -1,0 +1,27 @@
+# Leo (@leojm7jm9-jpg) — AI Context Index
+last_updated: 2026-12-05
+
+## Identity
+- Name: Leo
+- GitHub: https://github.com/leojm7jm9-jpg
+- Focus: Async Python simulation systems, interactive 3D web prototypes, AI-native developer workflows
+
+## Active Projects
+1. Prediction Market Simulation & Trading Framework: Modular async Python system for real-time orderbook/oracle ingestion, strict paper-trading simulation with depth and slippage modeling, risk guardrails, settlement reconciliation, and live observability dashboards.
+2. Interactive 3D Web Prototypes: Lightweight browser-based 3D creative coding experiments using HTML5, CSS, JavaScript, and WebGL.
+3. AI-Native Context & Agent Workflows: Open, low-token structured context interfaces and autonomous multi-agent workflows.
+
+## Tech Stack
+- Languages: Python 3.11+, JavaScript/TypeScript, HTML5/CSS3
+- Libraries & Tools: asyncio, httpx, websockets, pydantic, rich, pytest, uv, SQLite, WebGL, Git/GitHub CLI
+
+## Preferred AI Interaction Style
+- User conversation language: Traditional Chinese (keep code identifiers, file paths, CLI commands, and technical terms in English).
+- Code, docs, and repo artifacts: English unless requested otherwise.
+- Working style: Concise, high-signal responses; autonomous end-to-end execution with strict verification gates; never leak secrets, PII, or proprietary parameters.
+
+## Direct Context Links (Raw)
+- llms.txt: https://raw.githubusercontent.com/leojm7jm9-jpg/leojm7jm9-jpg/main/llms.txt
+- NOW.md: https://raw.githubusercontent.com/leojm7jm9-jpg/leojm7jm9-jpg/main/NOW.md
+- context.json: https://raw.githubusercontent.com/leojm7jm9-jpg/leojm7jm9-jpg/main/context.json
+- README.md: https://raw.githubusercontent.com/leojm7jm9-jpg/leojm7jm9-jpg/main/README.md
